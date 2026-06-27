@@ -1,0 +1,12 @@
+PyQt5
+psutil
+watchdog
+matplotlib
+reportlab
+pandas
+openpyxl
+fpdf2
+requests
+Pillow
+pywin32
+WMI
